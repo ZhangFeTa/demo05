@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<ruleset name="Custom Rules"
+    xmlns="http://pmd.sourceforge.net/ruleset/2.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://pmd.sourceforge.net/ruleset/2.0.0 https://pmd.sourceforge.io/ruleset_2_0_0.xsd">
+
+    <description>
+        Custom PMD ruleset for AI-Native Architecture.
+    </description>
+
+    <!-- Error Prone Rules -->
+    <rule ref="category/java/errorprone.xml/AvoidBranchingStatementAsLastInLoop"/>
+    <rule ref="category/java/errorprone.xml/AvoidCatchingNPE"/>
+    <rule ref="category/java/errorprone.xml/AvoidLosingExceptionInformation"/>
+    <rule ref="category/java/errorprone.xml/EmptyCatchBlock"/>
+    <rule ref="category/java/errorprone.xml/ReturnFromFinallyBlock"/>
+
+    <!-- Best Practices -->
+    <rule ref="category/java/bestpractices.xml/AvoidPrintStackTrace"/> <!-- Must use Slf4j -->
+    <rule ref="category/java/bestpractices.xml/SystemPrintln"/> <!-- Must use Slf4j -->
+    <rule ref="category/java/bestpractices.xml/PreserveStackTrace"/>
+
+    <!-- Performance -->
+    <rule ref="category/java/performance.xml/AvoidInstantiatingObjectsInLoops"/>
+    <rule ref="category/java/performance.xml/BigIntegerInstantiation"/>
+    
+    <!-- Design -->
+    <rule ref="category/java/design.xml/CollapsibleIfStatements"/>
+    <rule ref="category/java/design.xml/SimplifyBooleanReturns"/>
+    <rule ref="category/java/design.xml/UselessOverridingMethod"/>
+
+</ruleset>
